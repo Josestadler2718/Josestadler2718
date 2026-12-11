@@ -1,8 +1,8 @@
-# Oi, eu sou o José Augusto 👋
+Meu nome é José Augusto da Rocha Stadler da Silva Leite
 
 Estudante de Ciência da Computação na Unigranrio | Afya, com foco em **back-end com Python** e **automação de processos (RPA)**. Também venho estudando cibersegurança.
 
-📍 Duque de Caxias (RJ) · 🔎 **Procurando estágio ou vaga de desenvolvedor júnior**, presencial, híbrido ou remoto
+ Duque de Caxias (RJ) ·  **Procurando estágio ou vaga de desenvolvedor júnior**, presencial, híbrido ou remoto
 
 Trabalho num escritório de contabilidade, onde entrei como estagiário em 2025 e fui efetivado. Foi ali que comecei a me interessar por automação: muita tarefa do dia a dia é repetitiva, e dá para resolver isso com código. Lá também aprendi a cuidar de dado sensível: antes de usar qualquer ferramenta de IA, anonimizo as informações dos clientes, como pede a LGPD.
 
