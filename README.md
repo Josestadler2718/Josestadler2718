@@ -14,8 +14,7 @@ Em paralelo, faço sites e sistemas para pequenos negócios como freelancer.
 |---|---|---|
 | **[Sistema de venda para lojas (PDV)](https://github.com/Josestadler2718/sistema-de-vendas-pdv)** | Projeto próprio, em desenvolvimento e com código privado. Um ponto de venda com login, API própria e que continua funcionando sem internet. | Python · PostgreSQL |
 | **Robô de faturamento** | Em desenvolvimento. Automação que atualiza planilhas e gera declarações de faturamento dos últimos 12 meses. | Python · Excel |
-| **[Science Burger – Backend](https://github.com/Josestadler2718/science-burger-backend)** | Minha parte no projeto em grupo da faculdade: a API de cadastro e login dos clientes, com senhas protegidas. | FastAPI · MySQL · bcrypt |
-| **[Burger Tech](https://github.com/Josestadler2718/burger-tech-principal)** | O sistema completo do mesmo projeto em grupo, feito com Vandrey Silva, Luiz Arthur e Lincoln Cruz: pedidos pelo site ou pela mesa, com QR code, e painel em tempo real. | FastAPI · SQLite · React · TypeScript (em grupo) |
+| **[Science Burger – Backend](https://github.com/Josestadler2718/science-burger-backend)** | Minha parte num projeto em grupo da faculdade, um sistema de pedidos para hamburgueria: a API de cadastro e login dos clientes, com senhas protegidas. | FastAPI · MySQL · bcrypt |
 
 ## Ferramentas que eu uso
 
