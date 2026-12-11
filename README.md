@@ -29,6 +29,7 @@ Em paralelo, faço sites e sistemas para pequenos negócios como freelancer.
 ## O que estou estudando agora
 
 - Python do básico ao avançado, JavaScript e TypeScript, na Udemy
+- Cibersegurança, na Cisco Networking Academy
 - Cibersegurança, segurança digital e Power BI, na Santander Open Academy
 - Linux no dia a dia: uso Ubuntu no notebook e tenho o Kali Linux numa máquina virtual para praticar
 - Inglês intermediário, na Fisk
